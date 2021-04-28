@@ -1,5 +1,3 @@
-# Home
-
 # **Welcome to the fetchThis wiki!**
 
 This example will be based off of [Twitter](https://twitter.com/).
