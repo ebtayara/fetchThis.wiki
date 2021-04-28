@@ -3,7 +3,7 @@
 This example will be based off of [Twitter](https://twitter.com/).
 Bluebird, a [Twitter](https://twitter.com/) clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
 
-## [**Feature List**](https://github.com/appacademy-starters/express-project-planning-example/wiki/MVP-Feature-List)
+## [**Feature List**](https://github.com/ebtayara/fetchThis/wiki/MVP-Feature-List)
 
 List of features needed for the minimum viable product, MVP
 
