@@ -1,7 +1,6 @@
 # Home
-Team Snake Island edited this page on 28 April ·
 
-# **Welcome to the express-project-planning-example wiki!**
+# **Welcome to the fetchThis wiki!**
 
 This example will be based off of [Twitter](https://twitter.com/).
 Bluebird, a [Twitter](https://twitter.com/) clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
