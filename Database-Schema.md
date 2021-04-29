@@ -12,7 +12,7 @@ Database Schema
 
 * index on `email, unique: true`
 
-## `fetchThisTask`
+## `task`
 | column name                       | data type | details               |
 | --------------------------------- | --------- | --------------------- |
 | id                                | integer   | not null, primary key |
@@ -24,7 +24,7 @@ Database Schema
 
 * `userId` references `users` table
 
-## `fetchThisTaskDetail`
+## `task detail`
 | column name                                                     | data type | details               |
 | --------------------------------------------------------------- | --------- | --------------------- |
 | id                                                              | integer   | not null, primary key |
@@ -39,7 +39,7 @@ Database Schema
 * `userId` references `users` table
 * `fetchThisTaskDetailId` references `fetchThisTaskDetails` table
 
-## `fetchThisTaskCost`
+## `task cost`
 | column name                                                     | data type | details                        |
 | --------------------------------------------------------------- | --------- | ------------------------------ |
 | id                                                              | integer   | not null, primary key          |
@@ -49,7 +49,7 @@ Database Schema
 |                                                                 |           |                                |
 | `userId` references `users` table                               |           |                                |
 | `fetchThisTaskId` references `fetchThisTasks` table             |           |                                |
-| `fetchThisTaskDetailId` references `fetchThisTaskDetails` table
+| `fetchThisTaskDetailId` references `fetchThisTaskDetails` table |           |                                |
 | `fetchThisTaskCostId` references `fetchThisTaskCosts` table     |           |                                |
 
 
