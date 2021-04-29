@@ -40,18 +40,17 @@
 - As a logged in user, I want to be able to post new FetchThisTask.
     - When I'm on the `/new-FetchThisTask` page:
         - I can write and submit a new FetchThisTask.
-            - So that I can share my tasks and dates with my friends.
+            
 
 **Viewing FetchThisTask**
 
 - As a logged in *or* logged out user, I want to be able to view a selection of the most recent FetchThisTask.
     - When I'm on the `/FetchThisTask` page:
         - I can view the ten most recently posted FetchThisTask.
-            - So that I can read and interact with the thoughts and memes of my friends.
 - As a logged in *or* logged out user, I want to be able to view a specific FetchThisTask and its associated Details
     - When I'm on the `/FetchThisTask/:id` page:
         - I can view the content of the FetchThisTask, as well as the associated Details
-            - So that I can read and interact with the FetchThisTask Details of my friends, and add my own FetchThisTask Details.
+            
 
 **Updating FetchThisTask**
 
