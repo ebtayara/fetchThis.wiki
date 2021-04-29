@@ -46,7 +46,6 @@ Database Schema
 | userId                                                          | integer   | not null, indexed, foreign key |
 | fetchThisTaskId                                                 | integer   | indexed, foreign key           |
 | fetchThisTaskDetailId                                           | integer   | indexed, foreign key           |
-|                                                                 |           |                                |
 | `userId` references `users` table                               |           |                                |
 | `fetchThisTaskId` references `fetchThisTasks` table             |           |                                |
 | `fetchThisTaskDetailId` references `fetchThisTaskDetails` table |           |                                |
