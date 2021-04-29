@@ -1,7 +1,7 @@
 # **Welcome to the fetchThis wiki!**
 
 This example will be based off of [Remember the Milk](https://rememberthemilk.com/).
-fetchThis, a [Remember the Milk](https://rememberthemilk.com/).clone, is a social media application that allows users to publicly store short detailed tasks that can be viewed
+fetchThis, a [Remember the Milk](https://rememberthemilk.com/) clone, is a social media application that allows users to publicly store short detailed tasks that can be viewed
 
 ## [**Feature List**](https://github.com/ebtayara/fetchThis/wiki/MVP-Feature-List)
 
