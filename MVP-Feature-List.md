@@ -12,10 +12,16 @@ fetchThis, a Remember the Milk clone, is a media application that allows users t
 3. fetchThisTask
 - Logged in users can post fetchThisTask on fetchThisTask.
 - Logged in users can edit and delete their fetchThisTask.
-4. fetchThisTaskDetail
-- Logged in users can post fetchThisTaskDetail on fetchThisTaskDetail.
-- Logged in users can edit and delete their own fetchThisTaskDetail.
-5. Production README
+4. fetchThisList
+- Logged in users can post fetchThisList on fetchThisList.
+- Logged in users can edit and delete their own fetchThisList.
+5. fetchThisSummary
+- Logged in users can post fetchThisSummary on fetchThisSummary.
+- Logged in users can edit and delete their own fetchThisSummary.
+6. fetchThisSearch
+- Logged in users can post fetchThisSearch on fetchThisSearch.
+- Logged in users can edit and delete their own fetchThisSearch.
+7. Production README
 - Brief explanation of what the app is and does.
 - How to start development environment
 - Technologies used
