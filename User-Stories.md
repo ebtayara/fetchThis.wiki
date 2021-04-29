@@ -24,10 +24,6 @@ I would like the website to inform me of the validations I failed to pass, and r
 
 
 
-
-# **User Stories**
-## **Users**
-
 **Sign Up**
 
 - As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
