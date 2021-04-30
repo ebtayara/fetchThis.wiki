@@ -4,7 +4,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## fetchThisTaskDetail
 
-* A logged in user may delete one of their own fetchThisTaskDetail, removing it from the list of visible fetchThisTaskDetail without causing a refresh/redirect.
+* A logged in user may delete one of their own fetchThisTask, removing it from the list of visible fetchThisTaskDetail without causing a refresh/redirect.
 
   * `DELETE /api/fetchThisTaskDetail/:id`
 
