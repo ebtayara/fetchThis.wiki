@@ -2,20 +2,31 @@
 
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-## fetchThisTask
-
-* A logged in user can create, retrieve or edit a fetchThisTask with visible confirmation without causing a refresh/redirect. They may also delete one of their own fetchThisTask, removing it from the list of visible fetchThisTask without causing a refresh/redirect. 
-  
-  * `POST /api/fetchThisTask/:id/thisTask`
-  * `GET /api/fetchThisTask/:id/thisTask`
-  * `PUT /api/fetchThisTask/:id/thisTask`
-  * `DELETE /api/fetchThisTask/:id`
-
 ## fetchThisList
 
-* A logged in user can edit a fetchThisTask or complete a fetchThisTask with visible confirmation without causing a refresh/redirect.
+* A logged in user can create, retrieve or edit a fetchThisList with visible confirmation without causing a refresh/redirect. They may also delete one of their own fetchThisList, removing it from the list of visible fetchThisList without causing a refresh/redirect. 
+  
+  * `POST /api/fetchThisList/:id/thisList`
+  * `GET /api/fetchThisList/:id/thisList`
+  * `PUT /api/fetchThisList/:id/thisList`
+  * `DELETE /api/fetchThisList/:id/thisList`
+
+## fetchThisTask
+
+* A logged in user can create or edit a fetchThisTask with visible confirmation without causing a refresh/redirect. They may also delete one of their own fetchThisTask, removing it from the list of visible fetchThisTask without causing a refresh/redirect. 
 
   * `POST /api/fetchThisTask/:id/thisTask`
-  * `POST /api/fetchThisTask/:id/thisTask`
-  * `DELETE /api/fetchThisTask/:id/thisTask`
+  * `PUT /api/fetchThisTask/:id/thisTask`
   * `DELETE /api/fetchThisTaskDetail/:id/thisTask`
+
+## fetchThisSummary
+
+  * `GET /api/fetchThisSummary/:id/thisSummary`
+  * `PUT /api/fetchThisSummary/:id/thisSummary`
+  * `DELETE /api/fetchThisSummary/:id/thisSummary`
+
+## fetchThisSearch
+
+  * `POST /api/fetchThisSearch/:id/thisSearch`
+  * `PUT /api/fetchThisSearch/:id/thisSearch`
+  * `DELETE /api/fetchThisSearch/:id/thisSearch`
