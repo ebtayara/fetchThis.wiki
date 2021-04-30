@@ -6,27 +6,27 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A logged in user can create, retrieve or edit a fetchThisList with visible confirmation without causing a refresh/redirect. They may also delete one of their own fetchThisList, removing it from the list of visible fetchThisList without causing a refresh/redirect. 
   
-  * `POST /api/fetchThisList/:id/thisList`
-  * `GET /api/fetchThisList/:id/thisList`
-  * `PUT /api/fetchThisList/:id/thisList`
-  * `DELETE /api/fetchThisList/:id/thisList`
+  * `POST /api/list/:id`
+  * `GET /api/list/:id`
+  * `PUT /api/list/:id`
+  * `DELETE /api/list/:id`
 
 ## fetchThisTask
 
 * A logged in user can create or edit a fetchThisTask with visible confirmation without causing a refresh/redirect. They may also delete one of their own fetchThisTask, removing it from the list of visible fetchThisTask without causing a refresh/redirect. 
 
-  * `POST /api/fetchThisTask/:id/thisTask`
-  * `PUT /api/fetchThisTask/:id/thisTask`
-  * `DELETE /api/fetchThisTaskDetail/:id/thisTask`
+  * `POST /api/task/:id`
+  * `PUT /api/task/:id`
+  * `DELETE /api/task/:id`
 
 ## fetchThisSummary
 
 * A logged in user can retrieve with visible confirmation without causing a refresh/redirect.
 
-  * `GET /api/fetchThisSummary/:id/thisSummary`
+  * `GET /api/summary/:id`
 
 ## fetchThisSearch
 
 * A logged in user can search for the tasks associated with their currently selected list.
 
-  * `GET /api/fetchThisSearch/:id/thisSearch`
+  * `GET /api/search/:id`
