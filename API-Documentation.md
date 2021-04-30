@@ -21,11 +21,15 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## fetchThisSummary
 
+* A logged in user can retrieve or edit a fetchThisSummary with visible confirmation without causing a refresh/redirect. They may also delete one of their own fetchThisSummary, removing it from the list of visible fetchThisSummary without causing a refresh/redirect. 
+
   * `GET /api/fetchThisSummary/:id/thisSummary`
   * `PUT /api/fetchThisSummary/:id/thisSummary`
   * `DELETE /api/fetchThisSummary/:id/thisSummary`
 
 ## fetchThisSearch
+
+* A logged in user can create or edit a fetchThisSearch with visible confirmation without causing a refresh/redirect. They may also delete one of their own fetchThisSearch, removing it from the list of visible fetchThisSearch without causing a refresh/redirect. 
 
   * `POST /api/fetchThisSearch/:id/thisSearch`
   * `PUT /api/fetchThisSearch/:id/thisSearch`
