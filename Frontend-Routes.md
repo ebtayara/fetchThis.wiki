@@ -20,7 +20,7 @@ This page displays a signup form.
 
 ## `/`
 
-This page displays the ten most recent fetchThisTasks as well as a navigation bar with login/signup or logout buttons.  Each fetchThisTask has an update and delete button _if it belongs to the currently logged in user_. 
+This page displays the ten most recent task as well as a navigation bar with login/signup or logout buttons.  Each task has an update and delete button _if it belongs to the currently logged in user_. 
 
 * `GET /`
 * `POST /app/:id/`
@@ -28,13 +28,13 @@ This page displays the ten most recent fetchThisTasks as well as a navigation ba
 
 ## `/app`
 
-This page displays a form with which a logged in user can craft a new fetchThisTask, as well as a navigation bar with login/signup or logout buttons.
+This page displays a form with which a logged in user can craft a new task, as well as a navigation bar with login/signup or logout buttons.
 
 * `POST /app`
 
 ## `/app/:id`
 
-This page displays individual fetchThisTasks with associated fetchThisTaskDetails, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the fetchThisTask, this page also displays an update and delete button. The logged in owners of those fetchThisTaskDetails can update or delete them.
+This page displays individual tasks with associated summary, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the task, this page also displays an update and delete button. The logged in owners of those tasks can update or delete them.
 
 * `GET /app/:id`
 * `POST /app/:id`
