@@ -1,5 +1,5 @@
 Database Schema
-##`users`
+## `users`
 
 | column name                    | data type | details                   |
 | ------------------------------ | --------- | ------------------------- |
@@ -34,4 +34,4 @@ Database Schema
 | created_at                        | datetime  | not null              |
 | updated-at                        | datetime  | not null              |
 |                                   |           |                       |
-* `userId` references `users` table
+* `userId` references `users` table. 'listId' referenced 'list' table.
