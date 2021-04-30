@@ -18,7 +18,6 @@ Database Schema
 | id                                | integer   | not null, primary key |
 | name                              | string    | not null              |
 | userId                            | integer   | not null, foreign key |
-| taskId (CARLOS DO WE NEED THIS?)  | integer   | not null, foreign key |
 | created_at                        | datetime  | not null              |
 | updated-at                        | datetime  | not null              |
 |                                   |           |                       |
@@ -31,6 +30,7 @@ Database Schema
 | name                              | string    | not null              |
 | description                       | string    | not null              |
 | userId                            | integer   | not null, foreign key |
+| listId                            | integer   | not null, foreign key |
 | created_at                        | datetime  | not null              |
 | updated-at                        | datetime  | not null              |
 |                                   |           |                       |
