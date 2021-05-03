@@ -7,7 +7,7 @@ fetchThis, a Remember the Milk clone, is a media application that allows users t
 - Users can sign up, log in, and log out.
 - Users can't use certain features without logging in (like create tasks and edit tasks).
 - Logged in users are directed to their profile page which displays their fetchThisTask.
-- Logged out users are directed to a page displaying their fetchThisTasks.
+- Logged out users are directed to a page displaying their fetchThisTask.
 2. Hosting on Heroku
 
 3. fetchThisList
