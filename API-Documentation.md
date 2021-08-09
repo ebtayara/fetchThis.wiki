@@ -21,7 +21,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user can create or edit a task with visible confirmation without causing a refresh/redirect. They may also delete one of their own task, removing it from the list of visible tasks without causing a refresh/redirect. 
 
   * `GET /api/tasks`
-  * `GET /api/tasks/:id
+  * `GET /api/tasks/:id`
   * `GET /api/tasks/:id/edit`
   * `GET /api/tasks/:id/completeTask`
   * `GET /api/tasks/:id/delete`
