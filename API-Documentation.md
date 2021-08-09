@@ -27,7 +27,7 @@ This web app uses the following API routes to dynamically update the page to cre
   * `GET /api/tasks/:id/delete`
   * `POST /api/tasks`
   * `POST /api/tasks/:id/edit`
-  * `POST /api/tasks/:id/delete
+  * `POST /api/tasks/:id/delete`
   * `PUT /api/task/:id`
   * `DELETE /api/task/:id`
 
