@@ -27,5 +27,5 @@ fetchThis, a Remember the Milk clone, is a web application that allows users to 
 5. Search
 - Logged in users can search for their tasks associated with their currently selected list on "/search".
 
-7. Hosting on Heroku
+6. Hosting on Heroku
 - Users can have access to fetchThis API via http://fetchthis.herokuapp.com/ 
