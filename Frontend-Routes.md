@@ -20,25 +20,51 @@ This page displays a signup form.
 
 ## `/`
 
-This page displays the ten most recent task as well as a navigation bar with login/signup or logout buttons.  Each task has an update and delete button _if it belongs to the currently logged in user_. 
+This is the fetchThis splash page that displays a custom fetchThis brand image carousel, navigation bar with login/signup, and logout buttons. 
 
 * `GET /`
-* `POST /app/:id/`
-* `DELETE /app/:id/`
+* `GET /app/login`
+* `GET /app/signUp`
+* `POST /app/login`
+* `POST /app/signUp`
+* `POST /app/logout`
 
-## `/app`
+## `/tasks`
 
-This page displays a form with which a logged in user can craft a new task, as well as a navigation bar with login/signup or logout buttons.
-
-* `POST /app`
-
-## `/app/:id`
-
-This page displays individual tasks with associated summary, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the task, this page also displays an update and delete button. The logged in owners of those tasks can update or delete them.
-
+This page displays a form with which a logged-in user can create, edit, view, and delete a new task.
+* `GET /app/`
 * `GET /app/:id`
-* `POST /app/:id`
-* `DELETE /app/:id`
+* `GET /app/:id/edit`
+* `GET /app/:id/delete`
+* `GET /app/:id/completeTask`
+* `POST /app/`
+* `POST /app/:id/edit`
+* `POST /app/:id/delete`
+* `POST /app/:id/completeTask`
 
+
+
+## `/lists`
+
+This page displays a form with which a logged-in user can create, edit, view, and delete a new lists.
+* `GET /app/`
+* `GET /app/:id`
+* `GET /app/:id/edit`
+* `GET /app/:id/delete`
+* `POST /app/`
+* `POST /app/:id/edit`
+* `POST /app/:id/delete`
+
+## `/search`
+
+The search bar is where a logged-in user can search for their tasks.
+* `GET /app/`
+* `GET /app/:searchString`
+
+## `/summary`
+
+The summary page is where a logged-in user can view their completed and incomplete tasks.
+* `GET /app/`
+* `GET /app/:id`
 
 
