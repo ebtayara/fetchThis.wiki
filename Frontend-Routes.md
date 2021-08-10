@@ -68,3 +68,7 @@ The summary page is where a logged-in user can view their completed and incomple
 * `GET /app/:id`
 
 
+## `/summary`
+
+The summary page is where users can view the team who developed fetchThis in a sprint week.
+* `GET /app/aboutUs`
