@@ -33,6 +33,34 @@
     - While on any page of the site:
         - I can log out of my account and be redirected to a page displaying recent FetchThisTask.
             - I can easily log out to keep my information secure.
+## **Lists**
+
+**Create a Lists**
+
+- As a logged in user, I want to be able to post a new list.
+    - When I'm on the `/lists` page:
+        - I can write and submit a new list.
+            
+
+**Viewing Lists**
+
+- As a logged in user I can view all lists.
+            
+
+**Updating Lists **
+
+- As a logged in user, I want to be able to edit my lists by clicking an Edit button associated with the list.
+    - When I'm on the `/lists`, `/lists/:id`, or `/lists/:id/edit pages:
+        - I can click "Edit" to make permanent changes to list I have posted.
+            - I can update the text content in my list.
+
+**Deleting Lists**
+
+- As a logged in user, I want to be able to delete my list by clicking a Delete button associated with the list.
+    - When I'm on the `/lists`, `/lists/:id`, or `/lists/:id/delete` pages:
+        - I can click "Delete" to permanently delete a list I have posted.
+            - When I realize I shouldn't have a list for something, I can easily remove it.
+
 
 ## **Tasks**
 
