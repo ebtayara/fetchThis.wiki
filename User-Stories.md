@@ -33,35 +33,31 @@
     - While on any page of the site:
         - I can log out of my account and be redirected to a page displaying recent FetchThisTask.
             - I can easily log out to keep my information secure.
-## **FetchThisTask**
 
-**Create FetchThisTask**
+## **Tasks**
 
-- As a logged in user, I want to be able to post new FetchThisTask.
-    - When I'm on the `/new-FetchThisTask` page:
-        - I can write and submit a new FetchThisTask.
+**Create a Task**
+
+- As a logged in user, I want to be able to post a new task.
+    - When I'm on the `/tasks` page:
+        - I can write and submit a new task.
             
 
 **Viewing FetchThisTask**
 
-- As a logged in *or* logged out user, I want to be able to view a selection of the most recent FetchThisTask.
-    - When I'm on the `/FetchThisTask` page:
-        - I can view the ten most recently posted FetchThisTask.
-- As a logged in *or* logged out user, I want to be able to view a specific FetchThisTask and its associated Details
-    - When I'm on the `/FetchThisTask/:id` page:
-        - I can view the content of the FetchThisTask, as well as the associated Details
+- As a logged in user I can view all tasks.
             
 
-**Updating FetchThisTask**
+**Updating Tasks **
 
-- As a logged in user, I want to be able to edit my FetchThisTask by clicking an Edit button associated with the FetchThisTask anywhere that FetchThisTask appears.
-    - When I'm on the `/FetchThisTask`, `/FetchThisTask/:id`, or `/users/:id/FetchThisTask` pages:
-        - I can click "Edit" to make permanent changes to FetchThisTask I have posted.
-            - I can fix any errors I make in my FetchThisTask.
+- As a logged in user, I want to be able to edit my tasks by clicking an Edit button associated with the task.
+    - When I'm on the `/tasks`, `/tasks/:id`, or `/users/:id/edit pages:
+        - I can click "Edit" to make permanent changes to task I have posted.
+            - I can update the text content in my task.
 
 **Deleting FetchThisTask**
 
-- As a logged in user, I want to be able to delete my FetchThisTask by clicking a Delete button associated with the FetchThisTask anywhere that FetchThisTask appears.
-    - When I'm on the `/FetchThisTask`, `/FetchThisTask/:id`, or `/users/:id/FetchThisTask` pages:
+- As a logged in user, I want to be able to delete my task by clicking a Delete button associated with the task.
+    - When I'm on the `/tasks`, `/tasks/:id`, or `/tasks/:id/delete` pages:
         - I can click "Delete" to permanently delete a FetchThisTask I have posted.
             - When I realize I shouldn't have a FetchThisTask for something, I can easily remove it.
